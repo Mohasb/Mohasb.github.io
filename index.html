@@ -1932,6 +1932,120 @@
         }
       }
 
+      /* Proyectos personales recientes (tarjetas compactas, debajo de DAW y DAM) */
+      .side-projects {
+        margin-top: clamp(5rem, 10vw, 8rem);
+        padding-top: clamp(3rem, 6vw, 4.5rem);
+        border-top: 1px solid var(--line);
+      }
+      .side-projects > h3 {
+        font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+        font-weight: 700;
+        margin-bottom: 0.6rem;
+      }
+      .side-projects > p {
+        color: var(--muted);
+        max-width: 62ch;
+        margin-bottom: 2.2rem;
+      }
+      .mini-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+      .mini {
+        display: grid;
+        grid-template-columns: 9.5rem minmax(0, 1fr);
+        gap: 1.4rem;
+        align-items: start;
+        padding: 1.4rem;
+        border-radius: 22px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+      }
+      .mini img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 390 / 844;
+        object-fit: cover;
+        border-radius: 18px;
+        border: 1px solid var(--line);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+      }
+      .mini h4 {
+        font-family: var(--display);
+        font-size: 1.45rem;
+        font-weight: 700;
+        margin: 0 0 0.4rem;
+      }
+      .mini .mini-lead {
+        color: var(--muted);
+        margin: 0 0 0.9rem;
+      }
+      .mini .features {
+        margin: 0 0 1rem;
+        font-size: 0.95rem;
+      }
+      .mini .features li::before {
+        background: var(--accent);
+      }
+      .mini .tech {
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin: 0 0 1rem;
+      }
+      .mini .actions .btn {
+        padding: 0.55rem 1rem;
+        font-size: 0.95rem;
+      }
+      .mini .btn {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--accent-ink);
+      }
+      .mini .btn.ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .mini .btn.ghost:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      @media (max-width: 1100px) {
+        .mini-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+      @media (max-width: 560px) {
+        /* Captura y título lado a lado; lista y botones a todo el ancho */
+        .mini {
+          grid-template-columns: 6rem minmax(0, 1fr);
+          grid-template-rows: auto 1fr;
+          gap: 0 1rem;
+          padding: 1.1rem;
+        }
+        .mini > div {
+          display: contents;
+        }
+        .mini img {
+          grid-row: 1 / span 2;
+          margin-bottom: 1rem;
+        }
+        .mini h4,
+        .mini .mini-lead {
+          grid-column: 2;
+        }
+        .mini .features,
+        .mini .tech,
+        .mini .actions {
+          grid-column: 1 / -1;
+        }
+        .mini .mini-lead {
+          font-size: 0.95rem;
+        }
+      }
+
       /* Experiencia */
       .jobs {
         list-style: none;
@@ -2150,6 +2264,12 @@
         }
       }
     </style>
+    <!-- Estadísticas de visitas (GoatCounter): sin cookies; el panel solo lo veo yo -->
+    <script
+      data-goatcounter="https://mohasb.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
   </head>
   <body>
     <a class="skip" href="#proyectos" data-i18n="nav.skip"
@@ -2495,7 +2615,7 @@
                     Desarrollé a partir de historias en Gherkin (BDD) y diseñé las pruebas con Xray, en Scrum.
                   </li>
                   <li data-i18n="job1.b6">
-                    Documenté en Confluence y Enterprise Architect. Traté directamente con el cliente en un equipo de más de 30 personas. La aplicación la usan más de 600 personas.
+                    Documenté en Confluence y Enterprise Architect. Traté directamente con el cliente en un equipo de más de 30 personas.
                   </li>
                 </ul>
               </div>
@@ -3032,6 +3152,68 @@
               </div>
             </div>
           </article>
+
+          <!-- PROYECTOS PERSONALES RECIENTES (hechos con ayuda de IA) -->
+          <div class="side-projects reveal">
+            <h3 data-i18n="side.title">Proyectos personales recientes</h3>
+            <p data-i18n="side.intro">
+              Apps hechas para grupos y comunidades. Desarrolladas con ayuda de Claude Code.
+            </p>
+            <div class="mini-grid">
+              <article class="mini">
+                <img
+                  src="img/bewater-movil.webp"
+                  width="520"
+                  height="1125"
+                  loading="lazy"
+                  alt="Pantalla de inicio de Be Water en el móvil: olas, viento y temperatura del agua en Benidorm, y una nota para cada deporte"
+                  data-i18n-attr="alt:bw.alt"
+                />
+                <div>
+                  <h4>Be Water</h4>
+                  <p class="mini-lead" data-i18n="bw.lead">
+                    Web de deportes de agua (surf, skimboard, kitesurf, paddle surf…) pensada para el móvil: previsión puntuada por deporte, diario de sesiones y comunidad.
+                  </p>
+                  <ul class="features">
+                    <li data-i18n="bw.f1">Nota de 0 a 100 por deporte con olas, viento y mar de Open-Meteo, y aprende tus condiciones ideales.</li>
+                    <li data-i18n="bw.f2">Avisos push con una Edge Function de Supabase y pg_cron.</li>
+                    <li data-i18n="bw.f3">Feed, mensajes, quedadas y panel de administración con moderación.</li>
+                  </ul>
+                  <p class="tech">Angular 22 · Supabase · PWA · Leaflet</p>
+                  <div class="actions">
+                    <a class="btn" href="https://mohasb.github.io/BeWater/" target="_blank" rel="noopener" data-i18n="side.web">Ver la web</a>
+                    <a class="btn ghost" href="https://github.com/Mohasb/BeWater" target="_blank" rel="noopener" data-i18n="side.code">Código</a>
+                  </div>
+                </div>
+              </article>
+              <article class="mini">
+                <img
+                  src="img/pocopescas-movil.webp"
+                  width="520"
+                  height="1125"
+                  loading="lazy"
+                  alt="Pantalla de inicio de Pocopescas en el móvil: índice de pesca de 90 y previsión de los próximos días"
+                  data-i18n-attr="alt:pp.alt"
+                />
+                <div>
+                  <h4>Pocopescas</h4>
+                  <p class="mini-lead" data-i18n="pp.lead">
+                    Diario de pesca para el móvil: registra sesiones y capturas, mira cuándo pican más y compite con tus amigos.
+                  </p>
+                  <ul class="features">
+                    <li data-i18n="pp.f1">Índice de actividad por horas con presión, viento, oleaje, luna y periodos solunares, que se ajusta a cómo pescas tú.</li>
+                    <li data-i18n="pp.f2">Offline-first: guarda al instante en el móvil y sincroniza con Supabase al volver la conexión.</li>
+                    <li data-i18n="pp.f3">Seguridad por filas (RLS): cada usuario solo puede cambiar sus datos y sus fotos.</li>
+                  </ul>
+                  <p class="tech">Angular 22 · Signals · Supabase · PWA</p>
+                  <div class="actions">
+                    <a class="btn" href="https://mohasb.github.io/PocoPescas/" target="_blank" rel="noopener" data-i18n="side.web">Ver la web</a>
+                    <a class="btn ghost" href="https://github.com/Mohasb/PocoPescas" target="_blank" rel="noopener" data-i18n="side.code">Código</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
 

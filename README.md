@@ -1,60 +1,62 @@
 # Muhammad Hicho Haidor · Portfolio
 
-[![Muhammad Hicho Haidor, desarrollador de software, con sus proyectos MHCars y Modelia](og-image.jpg)](https://mohasb.github.io)
+**English** · [Español](README.es.md)
 
-**Web:** [mohasb.github.io](https://mohasb.github.io)
+[![Muhammad Hicho Haidor, software developer, with his projects MHCars and Modelia](og-image.jpg)](https://mohasb.github.io)
 
-Portfolio profesional de Muhammad Hicho Haidor, desarrollador de software. Reúne mi experiencia en proyectos empresariales para Iberdrola y Orange (NTT DATA), mi formación y mis dos proyectos finales, **MHCars** (DAW) y **Modelia** (DAM). Los dos proyectos se pueden probar en vivo desde la propia página, sin instalar nada.
+**Website:** [mohasb.github.io](https://mohasb.github.io)
 
-![Cabecera del portfolio: rol, nombre, presentación y el escaparate con MHCars y Modelia](docs/cabecera.jpg)
+Professional portfolio of Muhammad Hicho Haidor, software developer. It brings together my experience on enterprise projects for Iberdrola and Orange (NTT DATA), my education, and my two final projects, **MHCars** (web development degree) and **Modelia** (multiplatform development degree). Both projects can be tried live from the page itself, with nothing to install. Below them, recent personal projects such as **[Be Water](https://github.com/Mohasb/BeWater)** (water sports) and **[Pocopescas](https://github.com/Mohasb/PocoPescas)** (fishing log), built with Angular 22 and Supabase.
 
-## Qué incluye
+![Portfolio header: role, name, introduction and the showcase with MHCars and Modelia](docs/cabecera.jpg)
 
-- **Demos en vivo integradas.** Cada proyecto se abre en una ventana de navegador dentro del portfolio, con vista de ordenador o de móvil. Las demos funcionan sin servidor: un backend simulado responde con el mismo formato que la API real.
-  - [MHCars](https://mohasb.github.io/MHCars-React/): React y ASP.NET Core. Alquiler y venta de coches con showroom 3D.
-  - [Modelia](https://mohasb.github.io/modeliaWeb/): Flutter y Spring Boot. Tienda multiplataforma con visor 3D y realidad aumentada.
-- **Escaparate en la cabecera:** los dos proyectos en vídeo, MHCars en una ventana de navegador y Modelia en otra ventana y en un teléfono.
-- **Diagramas animados de arquitectura** que muestran cómo viajan las peticiones entre el frontend, el backend y la base de datos de cada proyecto.
-- **Vídeos de vista previa** con capítulos, grabados automáticamente a partir de las demos reales.
-- **Bilingüe (español e inglés).** El idioma se elige automáticamente según el navegador.
-- **Modo claro y modo oscuro**, y una paleta de colores opcional que cambia en cada visita, con el contraste WCAG comprobado.
-- **Accesible y ligera.** HTML semántico, navegación con teclado, respeto a `prefers-reduced-motion` y diseño adaptado desde 360 px.
+## What's inside
 
-## Tecnología
+- **Built-in live demos.** Each project opens in a browser window inside the portfolio, in desktop or mobile view. The demos work without a server: a simulated backend answers in the same format as the real API.
+  - [MHCars](https://mohasb.github.io/MHCars-React/): React and ASP.NET Core. Car rental and sales with a 3D showroom.
+  - [Modelia](https://mohasb.github.io/modeliaWeb/): Flutter and Spring Boot. Cross-platform shop with a 3D viewer and augmented reality.
+- **Header showcase:** both projects on video, MHCars in a browser window and Modelia in another window and on a phone.
+- **Animated architecture diagrams** showing how requests travel between the frontend, the backend and the database of each project.
+- **Preview videos** with chapters, recorded automatically from the real demos.
+- **Bilingual (Spanish and English).** The language is picked automatically from the browser.
+- **Light and dark mode**, plus an optional colour palette that changes on every visit, with WCAG contrast checked.
+- **Accessible and lightweight.** Semantic HTML, keyboard navigation, `prefers-reduced-motion` support and a layout that adapts from 360 px.
 
-Es una web estática, sin frameworks ni proceso de build. Se publica tal cual con GitHub Pages.
+## Technology
 
-| Parte | Tecnología |
+A static website with no frameworks and no build step. It is published as-is with GitHub Pages.
+
+| Area | Technology |
 |---|---|
-| Web | HTML, CSS (variables de diseño y temas) y JavaScript sin dependencias |
-| Animaciones | Canvas 2D (fondo del hero), SVG (diagramas) y vídeo (escaparate de los proyectos) |
-| Traducciones | Diccionario JS que se carga solo cuando hace falta |
-| Herramientas | Node.js con Playwright y ffmpeg (vídeos e iconos), Python (paletas de color) |
+| Web | HTML, CSS (design tokens and themes) and dependency-free JavaScript |
+| Animations | Canvas 2D (hero background), SVG (diagrams) and video (project showcase) |
+| Translations | JS dictionary loaded only when needed |
+| Tooling | Node.js with Playwright and ffmpeg (videos and icons), Python (colour palettes) |
 
-## Estructura
+## Structure
 
 ```
-index.html               Toda la web: estructura, estilos y código
-assets/i18n/en.js        Textos en inglés (el español está en index.html)
-img/                     Vídeos de vista previa, imágenes fijas e iconos
-site.webmanifest         Nombre e iconos de la web en el móvil
-og-image.jpg             Imagen al compartir el enlace (LinkedIn, WhatsApp…)
-tools/preview/           Grabación de los vídeos y generación de iconos
-tools/paletas/           Generador de las paletas de color
-docs/guia.md             Guía de mantenimiento
-docs/cabecera.jpg        Captura de la cabecera para este README
+index.html               The whole site: structure, styles and code
+assets/i18n/en.js        English texts (Spanish lives in index.html)
+img/                     Preview videos, still images and icons
+site.webmanifest         Site name and icons on mobile
+og-image.jpg             Image shown when the link is shared (LinkedIn, WhatsApp…)
+tools/preview/           Video recording and icon generation
+tools/paletas/           Colour palette generator
+docs/guia.md             Maintenance guide (in Spanish)
+docs/cabecera.jpg        Header screenshot for this README
 ```
 
-## Ejecutar en local
+## Running locally
 
-No hace falta instalar nada. Abre la carpeta en VS Code y usa la extensión **Live Server**, o cualquier servidor estático:
+Nothing to install. Open the folder in VS Code and use the **Live Server** extension, or any static server:
 
 ```bash
 npx serve .
 ```
 
-Para mantener o ampliar la web, consulta la [guía de mantenimiento](docs/guia.md).
+To maintain or extend the site, see the [maintenance guide](docs/guia.md) (in Spanish).
 
-## Contacto
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/mhichohaidor) · [GitHub](https://github.com/Mohasb) · mhichoha@gmail.com

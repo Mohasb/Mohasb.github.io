@@ -33,6 +33,8 @@ Todo lo necesario para entender, modificar y volver a publicar el portfolio y su
 | Demo Modelia publicada | Repo `modeliaWeb`, rama `gh-pages` | Sí |
 | API Modelia | Repo `Mohasb/ModeliaBackend` | Sí |
 | App MHCars (código) | Repo `Mohasb/MHCars-React`: rama `demo` (modo demo) y rama `gh-pages` (publicada) | Sí |
+| Estadísticas de visitas | GoatCounter: panel privado en https://mohasb.goatcounter.com. Script al final del `<head>` de `index.html` | Sí (solo el script) |
+| Be Water y Pocopescas (proyectos personales, tarjetas pequeñas) | Repos `Mohasb/BeWater` y `Mohasb/PocoPescas`. Capturas en `img/*-movil.webp`, generadas con `tools/preview/capturar-personales.mjs` | Sí |
 | API MHCars | Repo `GestorAlquilerApi` | Sí |
 | `CLAUDE.md` (contexto para Claude Code) | Solo en local, excluido con `.gitignore` | **No** |
 | CV (`cv.pdf`, `.docx`) | Solo en local | **No** |
