@@ -1978,6 +1978,21 @@
         font-weight: 700;
         margin: 0 0 0.4rem;
       }
+      /* Etiqueta «En desarrollo» junto al título */
+      .mini .badge {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 0.5rem;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        font-family: var(--body);
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: var(--accent);
+        background: var(--accent-soft);
+        white-space: nowrap;
+      }
       .mini .mini-lead {
         color: var(--muted);
         margin: 0 0 0.9rem;
@@ -2043,6 +2058,10 @@
         }
         .mini .mini-lead {
           font-size: 0.95rem;
+        }
+        .mini .badge {
+          display: table;
+          margin: 0.3rem 0 0;
         }
       }
 
@@ -3209,6 +3228,32 @@
                   <div class="actions">
                     <a class="btn" href="https://mohasb.github.io/PocoPescas/" target="_blank" rel="noopener" data-i18n="side.web">Ver la web</a>
                     <a class="btn ghost" href="https://github.com/Mohasb/PocoPescas" target="_blank" rel="noopener" data-i18n="side.code">Código</a>
+                  </div>
+                </div>
+              </article>
+              <article class="mini">
+                <img
+                  src="img/egimaster-movil.webp"
+                  width="520"
+                  height="1125"
+                  loading="lazy"
+                  alt="Pantalla de inicio de Egi Master en el móvil: un pescador en el espigón de un puerto y, debajo, una barca navegando junto a la costa"
+                  data-i18n-attr="alt:egi.alt"
+                />
+                <div>
+                  <h4>Egi Master <span class="badge" data-i18n="side.wip">En desarrollo</span></h4>
+                  <p class="mini-lead" data-i18n="egi.lead">
+                    Juego 3D de pesca de calamares y sepias para el móvil, que se juega en el navegador: eliges sitio, lanzas, recoges y peleas cada captura.
+                  </p>
+                  <ul class="features">
+                    <li data-i18n="egi.f1">Escenas 3D con materiales PBR, sombras y postproceso, optimizadas para ir fluidas en el móvil.</li>
+                    <li data-i18n="egi.f2">Controles táctiles pensados para jugar con una mano, con modo Arcade y modo Realista.</li>
+                    <li data-i18n="egi.f3">Simulación de la pesca (condiciones, comportamiento de los calamares, enganches en el fondo y pelea) con tests en Vitest. En español e inglés.</li>
+                  </ul>
+                  <p class="tech">Babylon.js · TypeScript · Vite · Vitest</p>
+                  <div class="actions">
+                    <a class="btn" href="https://mohasb.github.io/egi-master/" target="_blank" rel="noopener" data-i18n="side.play">Jugar</a>
+                    <a class="btn ghost" href="https://github.com/Mohasb/egi-master" target="_blank" rel="noopener" data-i18n="side.code">Código</a>
                   </div>
                 </div>
               </article>

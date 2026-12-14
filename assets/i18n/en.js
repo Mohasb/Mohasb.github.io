@@ -111,6 +111,13 @@
   'pp.f1': 'Hourly activity index from pressure, wind, waves, the moon and solunar periods, adjusted to how you fish.',
   'pp.f2': 'Offline-first: saves instantly on the phone and syncs with Supabase when the connection comes back.',
   'pp.f3': 'Row Level Security (RLS): each user can only change their own data and photos.',
+  'side.wip': 'In development',
+  'side.play': 'Play',
+  'egi.alt': 'Egi Master home screen on a phone: an angler on a harbour breakwater and, below, a boat sailing along the coast',
+  'egi.lead': '3D squid and cuttlefish fishing game for your phone, played in the browser: pick a spot, cast, reel in and fight every catch.',
+  'egi.f1': '3D scenes with PBR materials, shadows and post-processing, optimised to run smoothly on phones.',
+  'egi.f2': 'Touch controls designed for one-handed play, with Arcade and Realistic modes.',
+  'egi.f3': 'Fishing simulation (conditions, squid behaviour, snags on the bottom and the fight) tested with Vitest. In Spanish and English.',
 
   'edu.title': 'Education',
   'edu.dam': 'Multiplatform Application Development',
